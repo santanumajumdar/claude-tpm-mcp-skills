@@ -1,1 +1,4 @@
-mcp\nfastmcp\nboto3\nPyGithub
+mcp
+fastmcp
+boto3
+PyGithub

@@ -1,1 +1,4 @@
-mcp\nfastmcp\npandas\nscikit-learn
+mcp
+fastmcp
+pandas
+scikit-learn

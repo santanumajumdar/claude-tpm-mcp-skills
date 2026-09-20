@@ -1,1 +1,3 @@
-mcp\nfastmcp\nprophet
+mcp
+fastmcp
+prophet

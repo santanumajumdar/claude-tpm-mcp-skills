@@ -1,1 +1,3 @@
-mcp\nfastmcp\ndatadog-api-client
+mcp
+fastmcp
+datadog-api-client

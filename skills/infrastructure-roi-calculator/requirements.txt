@@ -1,1 +1,3 @@
-mcp\nfastmcp\nboto3
+mcp
+fastmcp
+boto3

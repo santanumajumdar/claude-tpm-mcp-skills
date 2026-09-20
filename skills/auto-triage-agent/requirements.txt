@@ -1,1 +1,4 @@
-mcp\nfastmcp\nsentence-transformers\nrequests
+mcp
+fastmcp
+sentence-transformers
+requests

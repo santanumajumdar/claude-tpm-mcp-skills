@@ -1,1 +1,3 @@
-mcp\nfastmcp\nrequests
+mcp
+fastmcp
+requests

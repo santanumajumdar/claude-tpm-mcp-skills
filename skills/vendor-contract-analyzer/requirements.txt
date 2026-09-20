@@ -1,1 +1,3 @@
-mcp\nfastmcp\nPyPDF2
+mcp
+fastmcp
+PyPDF2

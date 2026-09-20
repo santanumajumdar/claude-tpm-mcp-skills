@@ -1,1 +1,4 @@
-mcp\nfastmcp\njira\ngoogle-api-python-client
+mcp
+fastmcp
+jira
+google-api-python-client

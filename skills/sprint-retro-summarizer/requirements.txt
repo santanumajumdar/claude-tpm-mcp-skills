@@ -1,1 +1,3 @@
-mcp\nfastmcp\nslack_sdk
+mcp
+fastmcp
+slack_sdk

@@ -1,1 +1,4 @@
-mcp\nfastmcp\nPyGithub\njira
+mcp
+fastmcp
+PyGithub
+jira

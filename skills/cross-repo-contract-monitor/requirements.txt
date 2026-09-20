@@ -1,1 +1,4 @@
-mcp\nfastmcp\nopenapi-schema-validator\npyyaml
+mcp
+fastmcp
+openapi-schema-validator
+pyyaml

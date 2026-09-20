@@ -1,1 +1,3 @@
-mcp\nfastmcp\njira
+mcp
+fastmcp
+jira
