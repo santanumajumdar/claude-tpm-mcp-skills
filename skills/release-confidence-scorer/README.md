@@ -10,7 +10,8 @@ This directory contains the **Release Confidence Scorer** skill, an MCP server d
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `GITHUB_TOKEN`\n- `JIRA_API_TOKEN`
+- `GITHUB_TOKEN`
+- `JIRA_API_TOKEN`
 
 ---
 

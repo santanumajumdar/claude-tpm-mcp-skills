@@ -10,7 +10,8 @@ This directory contains the **Incident Timeline Extractor** skill, an MCP server
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `SLACK_BOT_TOKEN`\n- `PAGERDUTY_API_KEY`
+- `SLACK_BOT_TOKEN`
+- `PAGERDUTY_API_KEY`
 
 ---
 

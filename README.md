@@ -9,7 +9,8 @@
 ## 📌 Overview
 
 <br/>
-\nThis repository provides highly advanced AI personas and skills tailored for Engineering Leaders. We offer two distinct tiers of usage depending on your technical comfort level.
+
+This repository provides highly advanced AI personas and skills tailored for Engineering Leaders. We offer two distinct tiers of usage depending on your technical comfort level.
 
 ### 🌟 Tier 1: Claude Native Skills (No-Code)
 Located in the `/claude-native-skills/` directory. These are purely prompt-based skills. 
@@ -40,7 +41,8 @@ Instead of manually searching for skills, run this MCP server. Claude will gain 
 
 ### 🐝 Tier 5: Autonomous Multi-Agent Swarms (NEW)
 Located in `/swarms`. Why use one agent when you can use five? These Python orchestrators chain our personas together. For example, the `saas_factory_swarm.py` spins up a CPO to write the vision, passes it to a TPM for Jira breakdown, and hands it to an SDE swarm to write the code concurrently.
-\n---
+
+---
 
 ---
 

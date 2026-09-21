@@ -13,7 +13,8 @@ Before running this skill, ensure you have the following installed:
 
 ### Required Environment Variables
 To securely connect to your infrastructure, this server requires the following API keys:
-- `BAMBOOHR_API_KEY`\n- `JIRA_API_TOKEN`
+- `BAMBOOHR_API_KEY`
+- `JIRA_API_TOKEN`
 
 ---
 

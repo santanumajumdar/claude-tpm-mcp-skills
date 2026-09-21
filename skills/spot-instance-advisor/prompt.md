@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `analyze_workload_uptime`\n- `suggest_spot_migration`
+- `analyze_workload_uptime`
+- `suggest_spot_migration`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

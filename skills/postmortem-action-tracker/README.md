@@ -10,7 +10,8 @@ This directory contains the **Postmortem Action Tracker** skill, an MCP server d
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `JIRA_API_TOKEN`\n- `CONFLUENCE_API_TOKEN`
+- `JIRA_API_TOKEN`
+- `CONFLUENCE_API_TOKEN`
 
 ---
 

@@ -13,7 +13,8 @@ Before running this skill, ensure you have the following installed:
 
 ### Required Environment Variables
 To securely connect to your infrastructure, this server requires the following API keys:
-- `SNYK_TOKEN`\n- `GITHUB_TOKEN`
+- `SNYK_TOKEN`
+- `GITHUB_TOKEN`
 
 ---
 

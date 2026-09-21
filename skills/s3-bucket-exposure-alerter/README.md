@@ -10,7 +10,8 @@ This directory contains the **S3 Bucket Exposure Alerter** skill, an MCP server 
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `AWS_ACCESS_KEY_ID`\n- `SLACK_BOT_TOKEN`
+- `AWS_ACCESS_KEY_ID`
+- `SLACK_BOT_TOKEN`
 
 ---
 

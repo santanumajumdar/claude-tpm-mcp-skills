@@ -13,7 +13,9 @@ Before running this skill, ensure you have the following installed:
 
 ### Required Environment Variables
 To securely connect to your infrastructure, this server requires the following API keys:
-- `DATADOG_API_KEY`\n- `DATADOG_APP_KEY`\n- `GITHUB_TOKEN`
+- `DATADOG_API_KEY`
+- `DATADOG_APP_KEY`
+- `GITHUB_TOKEN`
 
 ---
 

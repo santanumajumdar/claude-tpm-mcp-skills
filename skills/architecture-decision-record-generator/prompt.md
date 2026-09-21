@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `parse_slack_threads`\n- `generate_adr_markdown`
+- `parse_slack_threads`
+- `generate_adr_markdown`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

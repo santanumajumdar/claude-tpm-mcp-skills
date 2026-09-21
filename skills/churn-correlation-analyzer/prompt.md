@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `fetch_churn_events`\n- `correlate_with_jira_bugs`
+- `fetch_churn_events`
+- `correlate_with_jira_bugs`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

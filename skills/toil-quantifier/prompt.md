@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `fetch_ops_tickets`\n- `calculate_toil_percentage`
+- `fetch_ops_tickets`
+- `calculate_toil_percentage`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

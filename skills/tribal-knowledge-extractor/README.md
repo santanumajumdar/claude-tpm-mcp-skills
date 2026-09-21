@@ -10,7 +10,8 @@ This directory contains the **Tribal Knowledge Extractor** skill, an MCP server 
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `SLACK_BOT_TOKEN`\n- `CONFLUENCE_API_TOKEN`
+- `SLACK_BOT_TOKEN`
+- `CONFLUENCE_API_TOKEN`
 
 ---
 

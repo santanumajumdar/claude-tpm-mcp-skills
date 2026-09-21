@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `fetch_sprint_metrics`\n- `run_spillover_prediction`
+- `fetch_sprint_metrics`
+- `run_spillover_prediction`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

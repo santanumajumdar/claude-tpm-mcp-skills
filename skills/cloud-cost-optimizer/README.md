@@ -13,7 +13,9 @@ Before running this skill, ensure you have the following installed:
 
 ### Required Environment Variables
 To securely connect to your infrastructure, this server requires the following API keys:
-- `AWS_ACCESS_KEY_ID`\n- `AWS_SECRET_ACCESS_KEY`\n- `AWS_REGION`
+- `AWS_ACCESS_KEY_ID`
+- `AWS_SECRET_ACCESS_KEY`
+- `AWS_REGION`
 
 ---
 

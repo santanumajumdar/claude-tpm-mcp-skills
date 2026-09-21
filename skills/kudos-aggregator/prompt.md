@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `scan_slack_kudos`\n- `generate_kudos_digest`
+- `scan_slack_kudos`
+- `generate_kudos_digest`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

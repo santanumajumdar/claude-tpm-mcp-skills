@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `fetch_program_status`\n- `draft_executive_update`
+- `fetch_program_status`
+- `draft_executive_update`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

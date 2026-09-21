@@ -10,7 +10,8 @@ This directory contains the **Sprint Goal Generator** skill, an MCP server desig
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `JIRA_API_TOKEN`\n- `OPENAI_API_KEY`
+- `JIRA_API_TOKEN`
+- `OPENAI_API_KEY`
 
 ---
 

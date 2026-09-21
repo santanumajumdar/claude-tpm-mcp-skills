@@ -13,7 +13,8 @@ Before running this skill, ensure you have the following installed:
 
 ### Required Environment Variables
 To securely connect to your infrastructure, this server requires the following API keys:
-- `AWS_ACCESS_KEY_ID`\n- `GITHUB_TOKEN`
+- `AWS_ACCESS_KEY_ID`
+- `GITHUB_TOKEN`
 
 ---
 

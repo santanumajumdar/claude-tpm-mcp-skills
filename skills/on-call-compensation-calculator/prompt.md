@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `fetch_pagerduty_logs`\n- `calculate_compensation`
+- `fetch_pagerduty_logs`
+- `calculate_compensation`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

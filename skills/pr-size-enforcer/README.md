@@ -10,7 +10,8 @@ This directory contains the **Pr Size Enforcer** skill, an MCP server designed t
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `GITHUB_TOKEN`\n- `SLACK_BOT_TOKEN`
+- `GITHUB_TOKEN`
+- `SLACK_BOT_TOKEN`
 
 ---
 

@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `detect_architecture_changes`\n- `regenerate_diagrams`
+- `detect_architecture_changes`
+- `regenerate_diagrams`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

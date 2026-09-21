@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `analyze_alert_noise`\n- `suggest_threshold_adjustments`
+- `analyze_alert_noise`
+- `suggest_threshold_adjustments`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

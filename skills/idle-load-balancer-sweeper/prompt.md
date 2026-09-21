@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `find_idle_albs`\n- `delete_albs`
+- `find_idle_albs`
+- `delete_albs`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

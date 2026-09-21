@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `scan_prd_terminology`\n- `enforce_glossary`
+- `scan_prd_terminology`
+- `enforce_glossary`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

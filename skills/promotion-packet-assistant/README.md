@@ -10,7 +10,8 @@ This directory contains the **Promotion Packet Assistant** skill, an MCP server 
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `GITHUB_TOKEN`\n- `CONFLUENCE_API_TOKEN`
+- `GITHUB_TOKEN`
+- `CONFLUENCE_API_TOKEN`
 
 ---
 

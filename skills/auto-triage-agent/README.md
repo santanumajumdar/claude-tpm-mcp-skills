@@ -13,7 +13,9 @@ Before running this skill, ensure you have the following installed:
 
 ### Required Environment Variables
 To securely connect to your infrastructure, this server requires the following API keys:
-- `JIRA_API_TOKEN`\n- `JIRA_BASE_URL`\n- `OPENAI_API_KEY (for embeddings)`
+- `JIRA_API_TOKEN`
+- `JIRA_BASE_URL`
+- `OPENAI_API_KEY (for embeddings)`
 
 ---
 

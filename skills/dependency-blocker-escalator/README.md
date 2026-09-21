@@ -10,7 +10,8 @@ This directory contains the **Dependency Blocker Escalator** skill, an MCP serve
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `JIRA_API_TOKEN`\n- `SLACK_BOT_TOKEN`
+- `JIRA_API_TOKEN`
+- `SLACK_BOT_TOKEN`
 
 ---
 

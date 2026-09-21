@@ -10,7 +10,8 @@ This directory contains the **Engineering Kpi Dashboarder** skill, an MCP server
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `GITHUB_TOKEN`\n- `DATADOG_API_KEY`
+- `GITHUB_TOKEN`
+- `DATADOG_API_KEY`
 
 ---
 

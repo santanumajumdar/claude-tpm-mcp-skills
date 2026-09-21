@@ -10,7 +10,8 @@ This directory contains the **Tpm Portfolio Summarizer** skill, an MCP server de
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `JIRA_API_TOKEN`\n- `GITHUB_TOKEN`
+- `JIRA_API_TOKEN`
+- `GITHUB_TOKEN`
 
 ---
 

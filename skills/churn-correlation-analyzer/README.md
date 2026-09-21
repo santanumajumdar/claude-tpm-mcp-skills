@@ -10,7 +10,8 @@ This directory contains the **Churn Correlation Analyzer** skill, an MCP server 
 - [Claude Desktop App](https://claude.ai/download) or Cursor IDE
 
 ### Required Environment Variables
-- `JIRA_API_TOKEN`\n- `ZENDESK_API_TOKEN`
+- `JIRA_API_TOKEN`
+- `ZENDESK_API_TOKEN`
 
 ---
 

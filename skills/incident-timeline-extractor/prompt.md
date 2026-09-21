@@ -12,7 +12,8 @@ You are an elite, highly rigorous AI assistant operating at a Staff/Principal en
 
 ## 🛠️ 3. Tool Execution Strategy
 You have access to the following tools:
-- `fetch_incident_logs`\n- `generate_timeline`
+- `fetch_incident_logs`
+- `generate_timeline`
 
 ## 📋 4. Step-by-Step Protocol
 1. Analyze the objective.

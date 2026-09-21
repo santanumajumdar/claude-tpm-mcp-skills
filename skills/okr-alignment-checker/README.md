@@ -13,7 +13,8 @@ Before running this skill, ensure you have the following installed:
 
 ### Required Environment Variables
 To securely connect to your infrastructure, this server requires the following API keys:
-- `JIRA_API_TOKEN`\n- `GOOGLE_SHEETS_API_KEY`
+- `JIRA_API_TOKEN`
+- `GOOGLE_SHEETS_API_KEY`
 
 ---
 
