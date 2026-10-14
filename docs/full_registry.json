@@ -1,5 +1,5 @@
 {
-  "total_skills": 511,
+  "total_skills": 534,
   "skills": [
     {
       "name": "Garbage Collection Tuner",
@@ -2130,6 +2130,13 @@
       "path": "claude-native-skills/tpms/tpm-portfolio-summarizer.md"
     },
     {
+      "name": "Platform Devex Scorecard",
+      "description": "## \ud83c\udfad 1. Agent Persona",
+      "tier": 1,
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/tpms/platform-devex-scorecard.md"
+    },
+    {
       "name": "Software License Optimizer",
       "description": "## \ud83c\udfad 1. Agent Persona",
       "tier": 1,
@@ -2172,6 +2179,13 @@
       "path": "claude-native-skills/tpms/chaos-engineering-planner.md"
     },
     {
+      "name": "Multi Agent Cost Finops",
+      "description": "## \ud83c\udfad 1. Agent Persona",
+      "tier": 1,
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/tpms/multi-agent-cost-finops.md"
+    },
+    {
       "name": "Database Migration Reviewer",
       "description": "## \ud83c\udfad 1. Agent Persona",
       "tier": 1,
@@ -2191,6 +2205,13 @@
       "tier": 1,
       "type": "Markdown Prompt",
       "path": "claude-native-skills/tpms/dependency-blocker-escalator.md"
+    },
+    {
+      "name": "Eu Ai Act Readiness Tpm",
+      "description": "## \ud83c\udfad 1. Agent Persona",
+      "tier": 1,
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/tpms/eu-ai-act-readiness-tpm.md"
     },
     {
       "name": "Meeting Cost Calculator",
@@ -2445,6 +2466,13 @@
       "path": "claude-native-skills/tpms/mttr-trend-analyzer.md"
     },
     {
+      "name": "Mcp Enterprise Governance",
+      "description": "## \ud83c\udfad 1. Agent Persona",
+      "tier": 1,
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/tpms/mcp-enterprise-governance.md"
+    },
+    {
       "name": "Ci Pipeline Cost Estimator",
       "description": "## \ud83c\udfad 1. Agent Persona",
       "tier": 1,
@@ -2541,6 +2569,13 @@
       "tier": 1,
       "type": "Markdown Prompt",
       "path": "claude-native-skills/tpms/root-cause-analyzer.md"
+    },
+    {
+      "name": "Ai Agent Launch Orr",
+      "description": "## \ud83c\udfad 1. Agent Persona",
+      "tier": 1,
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/tpms/ai-agent-launch-orr.md"
     },
     {
       "name": "Tribal Knowledge Extractor",
@@ -2683,6 +2718,13 @@
       "path": "claude-native-skills/tpms/velocity-burnout-predictor.md"
     },
     {
+      "name": "Llm Eval Program Lead",
+      "description": "## \ud83c\udfad 1. Agent Persona",
+      "tier": 1,
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/tpms/llm-eval-program-lead.md"
+    },
+    {
       "name": "Backlog Staleness Purger",
       "description": "## \ud83c\udfad 1. Agent Persona",
       "tier": 1,
@@ -2816,11 +2858,32 @@
       "path": "skills/churn-correlation-analyzer"
     },
     {
+      "name": "Linear Github Sync Orchestrator",
+      "description": "Reconciles Linear issue states with GitHub Pull Requests to eliminate stale cycle boards and track unlinked PRs.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/linear-github-sync-orchestrator"
+    },
+    {
+      "name": "Ai Compliance Eu Ai Act Auditor",
+      "description": "Classifies enterprise AI features under EU AI Act risk tiers, audits Model Cards, and maps controls to the NIST AI Risk Management Framework (RMF).",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/ai-compliance-eu-ai-act-auditor"
+    },
+    {
       "name": "Software License Optimizer",
       "description": "## \ud83d\udcd6 Overview This directory contains the **Software License Optimizer** skill, an MCP server designed to Find unused SaaS licenses to cut costs.",
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/software-license-optimizer"
+    },
+    {
+      "name": "Capacity Monte Carlo Forecaster",
+      "description": "Replaces brittle single-point velocity averages with 5,000-trial Monte Carlo throughput simulations producing P50, P80, and P95 delivery confidence intervals.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/capacity-monte-carlo-forecaster"
     },
     {
       "name": "Onboarding Checklist Generator",
@@ -2835,6 +2898,20 @@
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/data-retention-enforcer"
+    },
+    {
+      "name": "Dora Flow Metrics Analyzer",
+      "description": "Calculates DORA 4-Key delivery performance, P50/P90 lead time for changes, Change Failure Rate, MTTR, and DevEx flow efficiency.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/dora-flow-metrics-analyzer"
+    },
+    {
+      "name": "Rfc Design Review Facilitator",
+      "description": "Automates pre-review gating for Engineering RFCs and Technical Design Docs by scoring NFR coverage, rollback plans, security, and cross-team sign-offs.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/rfc-design-review-facilitator"
     },
     {
       "name": "Incident Timeline Extractor",
@@ -2942,6 +3019,13 @@
       "path": "skills/pto-bottleneck-predictor"
     },
     {
+      "name": "Llm Token Budget Governor",
+      "description": "AI FinOps MCP server for tracking LLM token burn across Claude, GPT, and Gemini models, measuring prompt-caching efficiency, and projecting squad monthly spend.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/llm-token-budget-governor"
+    },
+    {
       "name": "Root Cause Analyzer",
       "description": "## \ud83d\udcd6 Overview This directory contains the **Root Cause Analyzer** skill, implemented as a standard Model Context Protocol (MCP) server. When attached to Claude Desktop or Cursor, it grants the AI the ability to securely connect to your enterprise tools and autonomously execute the specialized TPM workflows defined in `prompt.md`.",
       "tier": 2,
@@ -2954,6 +3038,13 @@
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/data-privacy-auditor"
+    },
+    {
+      "name": "Ai Agent Eval Tracker",
+      "description": "Evaluates AI agent and LLM benchmark runs (`pass@k`, baseline-vs-candidate regression diffs, P95 latency, and eval cost) to automate Go/No-Go prompt and model release gates.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/ai-agent-eval-tracker"
     },
     {
       "name": "Resource Allocation Matrix",
@@ -3005,8 +3096,15 @@
       "path": "skills/threat-model-assistant"
     },
     {
+      "name": "Api Breaking Change Detector",
+      "description": "Diffs OpenAPI 3.0/3.1 YAML or JSON specifications to catch removed endpoints, deleted HTTP methods, and newly required parameters before breaking downstream consumers.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/api-breaking-change-detector"
+    },
+    {
       "name": "Incident Postmortem Generator",
-      "description": "This MCP server automates the creation of blameless 5-Whys incident postmortems by analyzing structured event logs, summarizing the timeline, and drafting the core document.",
+      "description": "Generates blameless Correction-of-Error (COE) postmortems with structured timelines, 5-Whys root cause chains, and SMART CAPA action item validation.",
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/incident-postmortem-generator"
@@ -3031,6 +3129,13 @@
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/sprint-spillover-forecaster"
+    },
+    {
+      "name": "Program Raid Log Manager",
+      "description": "Quantitatively scores program Risks, Assumptions, Issues, and Dependencies (RAID), detects aging or unowned blockers, and builds Steering Committee Markdown reports.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/program-raid-log-manager"
     },
     {
       "name": "Docker Image Bloat Analyzer",
@@ -3073,6 +3178,13 @@
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/okr-alignment-checker"
+    },
+    {
+      "name": "Launch Readiness Gatekeeper",
+      "description": "Automates Big Tech Operational Readiness Reviews (ORR) and Go/No-Go release gating across SLOs, dashboards, runbooks, load testing, rollback verification, and security sign-off.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/launch-readiness-gatekeeper"
     },
     {
       "name": "On Call Compensation Calculator",
@@ -3150,6 +3262,13 @@
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/chaos-engineering-planner"
+    },
+    {
+      "name": "Executive Qbr Deck Generator",
+      "description": "Synthesizes OKR attainment, shipped milestones, and cross-team risks into a structured VP/SVP Quarterly Business Review (QBR) slide outline.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/executive-qbr-deck-generator"
     },
     {
       "name": "Monorepo Impact Analyzer",
@@ -3255,6 +3374,13 @@
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/deprecated-api-tracker"
+    },
+    {
+      "name": "Cross Org Dependency Resolver",
+      "description": "Runs Critical Path Method (CPM) scheduling across multi-team program DAGs, detects circular dependencies, computes float/slack days, and emits highlighted Mermaid diagrams.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/cross-org-dependency-resolver"
     },
     {
       "name": "Capacity Vs Allocation Tracker",
@@ -3367,6 +3493,13 @@
       "tier": 2,
       "type": "MCP / Python",
       "path": "skills/cloud-cost-optimizer"
+    },
+    {
+      "name": "Mcp Server Health Monitor",
+      "description": "Audits enterprise MCP servers for tool schema completeness, missing type hints/docstrings, tool-poisoning prompt injections, and `.mcp.json` secret hygiene.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/mcp-server-health-monitor"
     },
     {
       "name": "Multi Cloud Cost Comparator",
@@ -3502,6 +3635,13 @@
       "path": "skills/standup-blocker-summarizer"
     },
     {
+      "name": "Prompt Guardrail Redteamer",
+      "description": "Scans LLM inputs, retrieved RAG chunks, and agent tool outputs against OWASP LLM Top-10 prompt-injection, system-prompt extraction, and PII leakage patterns.",
+      "tier": 2,
+      "type": "MCP / Python",
+      "path": "skills/prompt-guardrail-redteamer"
+    },
+    {
       "name": "Error Message Polisher",
       "description": "## \ud83d\udcd6 Overview This directory contains the **Error Message Polisher** skill, an MCP server designed to Scans codebase for unhelpful error messages and suggests improvements.",
       "tier": 2,
@@ -3556,6 +3696,27 @@
       "tier": 3,
       "type": "CLI Harness",
       "path": "claude-code-terminal-harnesses/Santanu-Skill-Creator-Engine.md"
+    },
+    {
+      "name": "Santanu Mcp Builder Harness",
+      "description": "An advanced Claude Code terminal harness.",
+      "tier": 3,
+      "type": "CLI Harness",
+      "path": "claude-code-terminal-harnesses/Santanu-MCP-Builder-Harness.md"
+    },
+    {
+      "name": "Santanu Ai Eval Harness",
+      "description": "An advanced Claude Code terminal harness.",
+      "tier": 3,
+      "type": "CLI Harness",
+      "path": "claude-code-terminal-harnesses/Santanu-AI-Eval-Harness.md"
+    },
+    {
+      "name": "Santanu Launch Readiness Orr",
+      "description": "An advanced Claude Code terminal harness.",
+      "tier": 3,
+      "type": "CLI Harness",
+      "path": "claude-code-terminal-harnesses/Santanu-Launch-Readiness-ORR.md"
     },
     {
       "name": "Santanu Sev1 Incident Commander",
