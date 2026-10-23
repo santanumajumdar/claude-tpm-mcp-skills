@@ -1,32 +1,73 @@
-import os
+"""Release Notes Intelligence MCP Server."""
+
+from __future__ import annotations
+
 import json
-import logging
-from mcp.server.fastmcp import FastMCP
+import sys
+from pathlib import Path
+from typing import Dict, List
 
-logging.basicConfig(level=logging.INFO)
-logger = logging.getLogger(__name__)
+REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
-mcp = FastMCP('ReleaseNotes')
+from tpm_mcp_core import (  # noqa: E402
+    build_error_response,
+    build_tool_response,
+    create_mcp_server,
+    get_missing_env_vars,
+)
+
+mcp = create_mcp_server(
+    "ReleaseNotesIntelligence",
+    instructions="Classifies conventional commits and PRs into tailored Engineering, Customer, and Executive release notes.",
+)
+
 
 @mcp.tool()
-def get_merged_prs(repo_name: str, since_tag: str) -> str:
-    """
-    Queries the GitHub API to fetch all Pull Requests merged since a specific release tag.
-    """
-    if not os.environ.get("GITHUB_TOKEN"):
-        logger.error("Missing GITHUB_TOKEN")
-        return json.dumps({"error": "GITHUB_TOKEN required."})
-        
-    logger.info(f"Fetching PRs for {repo_name} since {since_tag}")
-    
-    return json.dumps({
-        "prs": [
-            {"id": 102, "title": "Migrate auth to JWT", "labels": ["backend", "security"]},
-            {"id": 104, "title": "Add dark mode toggle", "labels": ["frontend", "feature"]},
-            {"id": 105, "title": "Fix memory leak in image upload", "labels": ["bug", "performance"]}
-        ]
-    })
+def synthesize_release_notes(version: str, pr_titles_json: str) -> str:
+    """Categorize PR titles/commits into Features, Fixes, Breaking Changes, and Audience Summaries."""
+    try:
+        items: List[str] = json.loads(pr_titles_json)
+    except json.JSONDecodeError as exc:
+        return build_error_response("release-notes-intelligence", f"Invalid JSON list: {exc}")
 
-if __name__ == '__main__':
-    logger.info("Starting Release Notes Intelligence MCP Server...")
+    buckets: Dict[str, List[str]] = {"breaking": [], "features": [], "fixes": [], "chore_perf": []}
+    for raw in items:
+        s = str(raw).strip()
+        low = s.lower()
+        if "breaking" in low or "!:" in low:
+            buckets["breaking"].append(s)
+        elif low.startswith(("feat", "add", "launch", "new")):
+            buckets["features"].append(s)
+        elif low.startswith(("fix", "bug", "hotfix", "patch")):
+            buckets["fixes"].append(s)
+        else:
+            buckets["chore_perf"].append(s)
+
+    exec_summary = (
+        f"Release {version} ships {len(buckets['features'])} new capabilities, "
+        f"{len(buckets['fixes'])} stability fixes, and {len(buckets['breaking'])} breaking changes."
+    )
+    return build_tool_response(
+        "release-notes-intelligence",
+        exec_summary,
+        {"version": version, "executive_summary": exec_summary, "categorized_changes": buckets},
+        missing_env=get_missing_env_vars(["GITHUB_TOKEN"]),
+    )
+
+
+@mcp.resource("release://conventional-commits")
+def get_conventional_commit_spec() -> str:
+    """Supported commit prefix classification rules."""
+    return json.dumps({"feat": "Features", "fix": "Bug Fixes", "perf": "Performance", "!:": "Breaking Changes"}, indent=2)
+
+
+@mcp.prompt()
+def draft_multi_audience_release_notes(version: str) -> str:
+    """Prompt for generating customer-facing and engineering release changelogs."""
+    return f"Run `synthesize_release_notes` for {version} and produce both an executive summary and a customer changelog."
+
+
+if __name__ == "__main__":
     mcp.run()
