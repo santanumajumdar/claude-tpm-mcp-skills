@@ -1,0 +1,27 @@
+services:
+  skill-discovery:
+    build:
+      context: .
+      args:
+        SKILL_SLUG: skill-discovery-server
+    stdin_open: true
+    tty: true
+    env_file:
+      - path: .env
+        required: false
+
+  ai-agent-eval-tracker:
+    build:
+      context: .
+      args:
+        SKILL_SLUG: ai-agent-eval-tracker
+    stdin_open: true
+    tty: true
+
+  launch-readiness-gatekeeper:
+    build:
+      context: .
+      args:
+        SKILL_SLUG: launch-readiness-gatekeeper
+    stdin_open: true
+    tty: true
