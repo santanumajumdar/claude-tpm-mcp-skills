@@ -1,3 +1,2 @@
-fastapi
-uvicorn
-pydantic
+mcp>=1.2.0
+pydantic>=2.0.0
