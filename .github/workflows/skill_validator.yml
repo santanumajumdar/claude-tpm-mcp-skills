@@ -1,18 +1,26 @@
 name: Skill Validator
 
 on:
+  push:
+    branches: [ "main" ]
+    paths:
+      - 'claude-native-skills/**/*.md'
+      - 'skills/**'
   pull_request:
     paths:
       - 'claude-native-skills/**/*.md'
+      - 'skills/**'
 
 jobs:
   validate-skills:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
-      - name: Run Validator
-        run: python scripts/validate_skills.py
+          python-version: '3.11'
+      - name: Run Tier 1 & Tier 2 Validators
+        run: |
+          python scripts/validate_skills.py
+          python scripts/validate_mcp_servers.py
