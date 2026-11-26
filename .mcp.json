@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "skill-discovery-server": {
+      "command": "python3",
+      "args": ["./skills/skill-discovery-server/server.py"]
+    },
+    "ai-agent-eval-tracker": {
+      "command": "python3",
+      "args": ["./skills/ai-agent-eval-tracker/server.py"]
+    },
+    "llm-token-budget-governor": {
+      "command": "python3",
+      "args": ["./skills/llm-token-budget-governor/server.py"]
+    },
+    "program-raid-log-manager": {
+      "command": "python3",
+      "args": ["./skills/program-raid-log-manager/server.py"]
+    },
+    "launch-readiness-gatekeeper": {
+      "command": "python3",
+      "args": ["./skills/launch-readiness-gatekeeper/server.py"]
+    },
+    "dora-flow-metrics-analyzer": {
+      "command": "python3",
+      "args": ["./skills/dora-flow-metrics-analyzer/server.py"]
+    }
+  }
+}
