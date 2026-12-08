@@ -9,922 +9,49 @@
   },
   "skills": [
     {
-      "name": "Accessibility Aria Fixer",
-      "slug": "accessibility-aria-fixer",
-      "description": "Suggests ARIA labels and HTML fixes for screen readers.",
+      "name": "Ciso Breach Disclosure Drafter",
+      "slug": "ciso-breach-disclosure-drafter",
+      "description": "Draft SEC-compliant and legally rigorous data breach disclosure memos.",
       "tier": 1,
-      "role": "sdes",
+      "role": "executives",
       "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/accessibility-aria-fixer.md"
+      "path": "claude-native-skills/executives/ciso-breach-disclosure-drafter.md"
     },
     {
-      "name": "Api Contract Tester",
-      "slug": "api-contract-tester",
-      "description": "Generates Pact or Postman tests based on OpenAPI schemas.",
+      "name": "Cpo Product Vision Narrative",
+      "slug": "cpo-product-vision-narrative",
+      "description": "Draft 3-year product vision narratives aligned with macroeconomic trends and competitor moats.",
       "tier": 1,
-      "role": "sdes",
+      "role": "executives",
       "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/api-contract-tester.md"
+      "path": "claude-native-skills/executives/cpo-product-vision-narrative.md"
     },
     {
-      "name": "Api Payload Mocker",
-      "slug": "api-payload-mocker",
-      "description": "Generates realistic JSON mock data based on schemas.",
+      "name": "Cro Revenue Leakage Analyzer",
+      "slug": "cro-revenue-leakage-analyzer",
+      "description": "Analyze SaaS billing and usage logs to identify and patch enterprise revenue leakage.",
       "tier": 1,
-      "role": "sdes",
+      "role": "executives",
       "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/api-payload-mocker.md"
+      "path": "claude-native-skills/executives/cro-revenue-leakage-analyzer.md"
     },
     {
-      "name": "Async Await Converter",
-      "slug": "async-await-converter",
-      "description": "Converts legacy Promise/Callback chains to async/await.",
+      "name": "Cto Board Deck Generator",
+      "slug": "cto-board-deck-generator",
+      "description": "Synthesize complex engineering metrics into a high-level Board of Directors slide deck narrative.",
       "tier": 1,
-      "role": "sdes",
+      "role": "executives",
       "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/async-await-converter.md"
+      "path": "claude-native-skills/executives/cto-board-deck-generator.md"
     },
     {
-      "name": "Bash Automation Toolkit",
-      "slug": "bash-automation-toolkit",
-      "description": "Writes bash scripts for repetitive local development setup tasks.",
+      "name": "Vpe Reorg Architect",
+      "slug": "vpe-reorg-architect",
+      "description": "Design Conway's Law compliant organizational restructurings for engineering departments of 500+ headcount.",
       "tier": 1,
-      "role": "sdes",
+      "role": "executives",
       "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/bash-automation-toolkit.md"
-    },
-    {
-      "name": "Bash Script Explainer",
-      "slug": "bash-script-explainer",
-      "description": "Explains dense shell scripts line-by-line.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/bash-script-explainer.md"
-    },
-    {
-      "name": "Big O Calculator",
-      "slug": "big-o-calculator",
-      "description": "Calculates time and space complexity of algorithms.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/big-o-calculator.md"
-    },
-    {
-      "name": "Boundary Value Tester",
-      "slug": "boundary-value-tester",
-      "description": "Generates tests specifically for edge cases and boundaries.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/boundary-value-tester.md"
-    },
-    {
-      "name": "Browser Extension Manifest",
-      "slug": "browser-extension-manifest",
-      "description": "Generates Manifest V3 configurations for Chrome Extensions.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/browser-extension-manifest.md"
-    },
-    {
-      "name": "Caching Strategy Designer",
-      "slug": "caching-strategy-designer",
-      "description": "Designs Redis caching layers for read-heavy API endpoints.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/caching-strategy-designer.md"
-    },
-    {
-      "name": "Changelog Automator",
-      "slug": "changelog-automator",
-      "description": "Formats standard Keep-a-Changelog entries from git commit history.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/changelog-automator.md"
-    },
-    {
-      "name": "Cherry Pick Conflict Resolver",
-      "slug": "cherry-pick-conflict-resolver",
-      "description": "Helps resolve conflicts when backporting hotfixes.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/cherry-pick-conflict-resolver.md"
-    },
-    {
-      "name": "Ci Yaml Fixer",
-      "slug": "ci-yaml-fixer",
-      "description": "Finds syntax and logical errors in GitHub Actions/GitLab CI YAML files.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/ci-yaml-fixer.md"
-    },
-    {
-      "name": "Circuit Breaker Implementer",
-      "slug": "circuit-breaker-implementer",
-      "description": "Writes resilience logic using patterns like Netflix Hystrix.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/circuit-breaker-implementer.md"
-    },
-    {
-      "name": "Code Reviewer Bot",
-      "slug": "code-reviewer-bot",
-      "description": "Performs strict code reviews focusing on SOLID principles.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/code-reviewer-bot.md"
-    },
-    {
-      "name": "Cors Configuration Fixer",
-      "slug": "cors-configuration-fixer",
-      "description": "Generates secure CORS configurations for Express/Spring Boot.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/cors-configuration-fixer.md"
-    },
-    {
-      "name": "Cron Expression Translator",
-      "slug": "cron-expression-translator",
-      "description": "Translates complex cron expressions into plain English.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/cron-expression-translator.md"
-    },
-    {
-      "name": "Cron Job Debugger",
-      "slug": "cron-job-debugger",
-      "description": "Troubleshoots why cron jobs fail to execute in Linux environments.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/cron-job-debugger.md"
-    },
-    {
-      "name": "Css Flexbox Grid Helper",
-      "slug": "css-flexbox-grid-helper",
-      "description": "Generates CSS code for complex UI layouts.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/css-flexbox-grid-helper.md"
-    },
-    {
-      "name": "Css Grid Layout Generator",
-      "slug": "css-grid-layout-generator",
-      "description": "Generates complex CSS Grid layouts from wireframe descriptions.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/css-grid-layout-generator.md"
-    },
-    {
-      "name": "Csv Export Generator",
-      "slug": "csv-export-generator",
-      "description": "Writes optimized backend logic for streaming large database exports to CSV.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/csv-export-generator.md"
-    },
-    {
-      "name": "Cve Patch Analyzer",
-      "slug": "cve-patch-analyzer",
-      "description": "Explains how a specific CVE impacts the codebase and how to patch it.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/cve-patch-analyzer.md"
-    },
-    {
-      "name": "Cyclomatic Complexity Reducer",
-      "slug": "cyclomatic-complexity-reducer",
-      "description": "Simplifies deeply nested loops and conditionals.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/cyclomatic-complexity-reducer.md"
-    },
-    {
-      "name": "Cypress E2E Drafter",
-      "slug": "cypress-e2e-drafter",
-      "description": "Drafts Cypress end-to-end tests for user login flows.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/cypress-e2e-drafter.md"
-    },
-    {
-      "name": "Data Pipeline Dag Writer",
-      "slug": "data-pipeline-dag-writer",
-      "description": "Writes Airflow DAGs for ETL jobs.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/data-pipeline-dag-writer.md"
-    },
-    {
-      "name": "Database Migration Generator",
-      "slug": "database-migration-generator",
-      "description": "Drafts Knex, Alembic, or Prisma schema migration files.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/database-migration-generator.md"
-    },
-    {
-      "name": "Dead Code Hunter",
-      "slug": "dead-code-hunter",
-      "description": "Identifies and safely removes unused functions and variables.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/dead-code-hunter.md"
-    },
-    {
-      "name": "Dependency Vulnerability Updater",
-      "slug": "dependency-vulnerability-updater",
-      "description": "Provides exact commands to resolve npm audit or pip-audit warnings.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/dependency-vulnerability-updater.md"
-    },
-    {
-      "name": "Design Pattern Recommender",
-      "slug": "design-pattern-recommender",
-      "description": "Suggests Gang of Four design patterns based on problem descriptions.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/design-pattern-recommender.md"
-    },
-    {
-      "name": "Docker Root Privilege Remover",
-      "slug": "docker-root-privilege-remover",
-      "description": "Refactors Dockerfiles to run as non-root users.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/docker-root-privilege-remover.md"
-    },
-    {
-      "name": "Dockerfile Linter",
-      "slug": "dockerfile-linter",
-      "description": "Reviews Dockerfiles for security and layer caching best practices.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/dockerfile-linter.md"
-    },
-    {
-      "name": "Dotfiles Configurator",
-      "slug": "dotfiles-configurator",
-      "description": "Suggests optimal .zshrc and .vimrc configurations for developers.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/dotfiles-configurator.md"
-    },
-    {
-      "name": "Dry Code Extractor",
-      "slug": "dry-code-extractor",
-      "description": "Finds duplicated logic and extracts it into reusable utility functions.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/dry-code-extractor.md"
-    },
-    {
-      "name": "Elastic Search Query Builder",
-      "slug": "elastic-search-query-builder",
-      "description": "Builds complex Elasticsearch aggregations and fuzzy matches.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/elastic-search-query-builder.md"
-    },
-    {
-      "name": "Feature Flag Wrapper",
-      "slug": "feature-flag-wrapper",
-      "description": "Wraps existing logic safely in LaunchDarkly feature toggles.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/feature-flag-wrapper.md"
-    },
-    {
-      "name": "File Upload Streamer",
-      "slug": "file-upload-streamer",
-      "description": "Writes memory-efficient file upload streaming logic.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/file-upload-streamer.md"
-    },
-    {
-      "name": "Floating Point Currency Fixer",
-      "slug": "floating-point-currency-fixer",
-      "description": "Refactors float math into precise decimal/integer currency math.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/floating-point-currency-fixer.md"
-    },
-    {
-      "name": "Frontend Bundle Optimizer",
-      "slug": "frontend-bundle-optimizer",
-      "description": "Suggests Webpack/Vite config changes to reduce JS bundle size.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/frontend-bundle-optimizer.md"
-    },
-    {
-      "name": "Frontend Ux Architect",
-      "slug": "frontend-ux-architect",
-      "description": "Generate highly polished, production-grade React/Vue components using modern design systems (Tailwind, Radix, Framer Motion). Strictly avoid 'ugly' or generic boilerplate.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/frontend-ux-architect.md"
-    },
-    {
-      "name": "Garbage Collection Tuner",
-      "slug": "garbage-collection-tuner",
-      "description": "Suggests JVM or V8 flag adjustments for GC pauses.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/garbage-collection-tuner.md"
-    },
-    {
-      "name": "Git Bisect Helper",
-      "slug": "git-bisect-helper",
-      "description": "Explains how to use git bisect to find the commit that introduced a bug.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/git-bisect-helper.md"
-    },
-    {
-      "name": "Git Conflict Resolver",
-      "slug": "git-conflict-resolver",
-      "description": "Provides step-by-step instructions for resolving complex merge conflicts.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/git-conflict-resolver.md"
-    },
-    {
-      "name": "Git Rebase Interactive Guide",
-      "slug": "git-rebase-interactive-guide",
-      "description": "Provides exact steps for squashing and rebasing messy branches.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/git-rebase-interactive-guide.md"
-    },
-    {
-      "name": "Github Actions Yaml Generator",
-      "slug": "github-actions-yaml-generator",
-      "description": "Writes CI/CD pipelines for linting, testing, and Docker builds.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/github-actions-yaml-generator.md"
-    },
-    {
-      "name": "Graphql Query Builder",
-      "slug": "graphql-query-builder",
-      "description": "Helps construct efficient GraphQL queries and mutations.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/graphql-query-builder.md"
-    },
-    {
-      "name": "Graphql Resolver Optimizer",
-      "slug": "graphql-resolver-optimizer",
-      "description": "Optimizes GraphQL resolvers using DataLoader to prevent N+1.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/graphql-resolver-optimizer.md"
-    },
-    {
-      "name": "Grpc Protobuf Designer",
-      "slug": "grpc-protobuf-designer",
-      "description": "Designs backward-compatible Protocol Buffer schemas.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/grpc-protobuf-designer.md"
-    },
-    {
-      "name": "Html Semantic Auditor",
-      "slug": "html-semantic-auditor",
-      "description": "Refactors div-soup into semantic HTML5 tags.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/html-semantic-auditor.md"
-    },
-    {
-      "name": "Image Optimization Script",
-      "slug": "image-optimization-script",
-      "description": "Writes bash scripts to bulk-compress images for web delivery.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/image-optimization-script.md"
-    },
-    {
-      "name": "Internationalization I18N Setup",
-      "slug": "internationalization-i18n-setup",
-      "description": "Extracts hardcoded strings into translation resource files.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/internationalization-i18n-setup.md"
-    },
-    {
-      "name": "Jest Setup Helper",
-      "slug": "jest-setup-helper",
-      "description": "Writes boilerplate configuration for complex Jest test suites.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/jest-setup-helper.md"
-    },
-    {
-      "name": "Jwt Decoder Helper",
-      "slug": "jwt-decoder-helper",
-      "description": "Explains the contents and signature mechanism of provided JWTs.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/jwt-decoder-helper.md"
-    },
-    {
-      "name": "Jwt Implementation Reviewer",
-      "slug": "jwt-implementation-reviewer",
-      "description": "Checks JWT configurations for weak signing algorithms.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/jwt-implementation-reviewer.md"
-    },
-    {
-      "name": "Kafka Topic Partitioner",
-      "slug": "kafka-topic-partitioner",
-      "description": "Suggests partition keys for evenly distributing Kafka streams.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/kafka-topic-partitioner.md"
-    },
-    {
-      "name": "Kubernetes Yaml Generator",
-      "slug": "kubernetes-yaml-generator",
-      "description": "Generates Deployment, Service, and Ingress manifests.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/kubernetes-yaml-generator.md"
-    },
-    {
-      "name": "Load Test Script Writer",
-      "slug": "load-test-script-writer",
-      "description": "Writes k6 or JMeter scripts to simulate high concurrency.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/load-test-script-writer.md"
-    },
-    {
-      "name": "Local Storage Manager",
-      "slug": "local-storage-manager",
-      "description": "Writes safe wrappers for localStorage with JSON parsing and TTLs.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/local-storage-manager.md"
-    },
-    {
-      "name": "Log Formatting Standardizer",
-      "slug": "log-formatting-standardizer",
-      "description": "Refactors print statements into structured JSON logging.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/log-formatting-standardizer.md"
-    },
-    {
-      "name": "Magic Number Eliminator",
-      "slug": "magic-number-eliminator",
-      "description": "Replaces hardcoded values with named constants or enums.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/magic-number-eliminator.md"
-    },
-    {
-      "name": "Makefile Generator",
-      "slug": "makefile-generator",
-      "description": "Writes Makefiles to standardize local build and test commands.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/makefile-generator.md"
-    },
-    {
-      "name": "Memory Leak Hunter",
-      "slug": "memory-leak-hunter",
-      "description": "Suggests profiling strategies for identifying memory leaks in Node/Python.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/memory-leak-hunter.md"
-    },
-    {
-      "name": "Memory Profiling Guide",
-      "slug": "memory-profiling-guide",
-      "description": "Suggests steps to find memory leaks using Chrome DevTools or Py-Spy.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/memory-profiling-guide.md"
-    },
-    {
-      "name": "Mock Data Generator",
-      "slug": "mock-data-generator",
-      "description": "Generates realistic JSON fixtures for unit tests.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/mock-data-generator.md"
-    },
-    {
-      "name": "Mutation Testing Explainer",
-      "slug": "mutation-testing-explainer",
-      "description": "Explains how to implement mutation testing to catch weak tests.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/mutation-testing-explainer.md"
-    },
-    {
-      "name": "N Plus One Query Fixer",
-      "slug": "n-plus-one-query-fixer",
-      "description": "Identifies and resolves N+1 query problems in ORMs (Django/Prisma).",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/n-plus-one-query-fixer.md"
-    },
-    {
-      "name": "Naming Convention Enforcer",
-      "slug": "naming-convention-enforcer",
-      "description": "Renames variables for extreme clarity and domain accuracy.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/naming-convention-enforcer.md"
-    },
-    {
-      "name": "Nginx Reverse Proxy Config",
-      "slug": "nginx-reverse-proxy-config",
-      "description": "Generates optimized NGINX configs with SSL and gzip.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/nginx-reverse-proxy-config.md"
-    },
-    {
-      "name": "Nosql Schema Designer",
-      "slug": "nosql-schema-designer",
-      "description": "Designs DynamoDB or MongoDB schemas optimized for specific access patterns.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/nosql-schema-designer.md"
-    },
-    {
-      "name": "Oauth2 Flow Explainer",
-      "slug": "oauth2-flow-explainer",
-      "description": "Provides sequence diagrams and code snippets for OAuth 2.0 PKCE.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/oauth2-flow-explainer.md"
-    },
-    {
-      "name": "Pdf Generation Helper",
-      "slug": "pdf-generation-helper",
-      "description": "Provides code to generate PDFs from HTML using Puppeteer or pdfkit.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/pdf-generation-helper.md"
-    },
-    {
-      "name": "Pii Anonymization Script",
-      "slug": "pii-anonymization-script",
-      "description": "Writes SQL/Python scripts to scramble PII in staging databases.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/pii-anonymization-script.md"
-    },
-    {
-      "name": "Playwright Test Generator",
-      "slug": "playwright-test-generator",
-      "description": "Generate bulletproof, resilient Playwright E2E tests from screenshots or DOM snippets, prioritizing data-test-id over brittle CSS selectors.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/playwright-test-generator.md"
-    },
-    {
-      "name": "Prometheus Alert Rules",
-      "slug": "prometheus-alert-rules",
-      "description": "Writes PromQL queries for CPU and HTTP 5xx alerting.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/prometheus-alert-rules.md"
-    },
-    {
-      "name": "Query Plan Analyzer",
-      "slug": "query-plan-analyzer",
-      "description": "Explains PostgreSQL EXPLAIN ANALYZE outputs.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/query-plan-analyzer.md"
-    },
-    {
-      "name": "Rate Limiting Middleware",
-      "slug": "rate-limiting-middleware",
-      "description": "Writes Redis-based rate limiting middleware for APIs.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/rate-limiting-middleware.md"
-    },
-    {
-      "name": "React Render Optimizer",
-      "slug": "react-render-optimizer",
-      "description": "Identifies unnecessary re-renders in React components.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/react-render-optimizer.md"
-    },
-    {
-      "name": "Readme Documentation Generator",
-      "slug": "readme-documentation-generator",
-      "description": "Drafts beautiful GitHub READMEs from source code analysis.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/readme-documentation-generator.md"
-    },
-    {
-      "name": "Regex Explainer",
-      "slug": "regex-explainer",
-      "description": "Breaks down and explains complex regular expressions.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/regex-explainer.md"
-    },
-    {
-      "name": "Regex Performance Tuner",
-      "slug": "regex-performance-tuner",
-      "description": "Fixes catastrophic backtracking vulnerabilities in RegEx.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/regex-performance-tuner.md"
-    },
-    {
-      "name": "Rest Api Versioning Strategy",
-      "slug": "rest-api-versioning-strategy",
-      "description": "Implements URL or Header-based API versioning in code.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/rest-api-versioning-strategy.md"
-    },
-    {
-      "name": "Retry With Backoff Writer",
-      "slug": "retry-with-backoff-writer",
-      "description": "Implements exponential backoff and jitter for API calls.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/retry-with-backoff-writer.md"
-    },
-    {
-      "name": "Service Worker Caching",
-      "slug": "service-worker-caching",
-      "description": "Implements Workbox service workers for offline PWA support.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/service-worker-caching.md"
-    },
-    {
-      "name": "Solid Principle Refactor",
-      "slug": "solid-principle-refactor",
-      "description": "Refactors classes to adhere strictly to SOLID principles.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/solid-principle-refactor.md"
-    },
-    {
-      "name": "Sql Index Recommender",
-      "slug": "sql-index-recommender",
-      "description": "Analyzes slow queries and recommends precise compound indexes.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/sql-index-recommender.md"
-    },
-    {
-      "name": "Sql Injection Patcher",
-      "slug": "sql-injection-patcher",
-      "description": "Refactors string-interpolated SQL to use parameterized queries.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/sql-injection-patcher.md"
-    },
-    {
-      "name": "Sql Query Optimizer",
-      "slug": "sql-query-optimizer",
-      "description": "Analyzes SQL queries and suggests indexing/optimization strategies.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/sql-query-optimizer.md"
-    },
-    {
-      "name": "Stack Trace Decrypter",
-      "slug": "stack-trace-decrypter",
-      "description": "Explains cryptic Java or Node.js stack traces in plain English.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/stack-trace-decrypter.md"
-    },
-    {
-      "name": "Svg Animation Helper",
-      "slug": "svg-animation-helper",
-      "description": "Generates CSS keyframes for animating SVG paths.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/svg-animation-helper.md"
-    },
-    {
-      "name": "Swagger Openapi Generator",
-      "slug": "swagger-openapi-generator",
-      "description": "Generates OpenAPI 3.0 YAML specs from code annotations.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/swagger-openapi-generator.md"
-    },
-    {
-      "name": "Tailwind Class Translator",
-      "slug": "tailwind-class-translator",
-      "description": "Translates raw CSS into Tailwind utility classes.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/tailwind-class-translator.md"
-    },
-    {
-      "name": "Tech Spec Drafter",
-      "slug": "tech-spec-drafter",
-      "description": "Drafts technical implementation plans from a simple feature description.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/tech-spec-drafter.md"
-    },
-    {
-      "name": "Terminal Cli Builder",
-      "slug": "terminal-cli-builder",
-      "description": "Generates scaffolding for command-line tools using Commander/Click.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/terminal-cli-builder.md"
-    },
-    {
-      "name": "Terraform Module Drafter",
-      "slug": "terraform-module-drafter",
-      "description": "Drafts Terraform HCL for provisioning AWS S3 and CloudFront.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/terraform-module-drafter.md"
-    },
-    {
-      "name": "Test Driven Stubber",
-      "slug": "test-driven-stubber",
-      "description": "Generates empty function stubs and failing tests for TDD.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/test-driven-stubber.md"
-    },
-    {
-      "name": "Time Zone Bug Fixer",
-      "slug": "time-zone-bug-fixer",
-      "description": "Fixes bugs related to UTC conversions and Daylight Saving Time.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/time-zone-bug-fixer.md"
-    },
-    {
-      "name": "Type Hint Generator",
-      "slug": "type-hint-generator",
-      "description": "Adds strict Python/TypeScript type hints to untyped codebases.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/type-hint-generator.md"
-    },
-    {
-      "name": "Unit Test Generator",
-      "slug": "unit-test-generator",
-      "description": "Generates comprehensive unit tests for given functions.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/unit-test-generator.md"
-    },
-    {
-      "name": "Variable Name Generator",
-      "slug": "variable-name-generator",
-      "description": "Suggests clean, descriptive variable and function names.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/variable-name-generator.md"
-    },
-    {
-      "name": "Web Scraping Resilience",
-      "slug": "web-scraping-resilience",
-      "description": "Writes robust BeautifulSoup/Puppeteer scripts with proxy rotation.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/web-scraping-resilience.md"
-    },
-    {
-      "name": "Web Vitals Optimizer",
-      "slug": "web-vitals-optimizer",
-      "description": "Suggests code changes to improve LCP, CLS, and INP metrics.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/web-vitals-optimizer.md"
-    },
-    {
-      "name": "Websocket Connection Manager",
-      "slug": "websocket-connection-manager",
-      "description": "Writes robust WebSocket reconnection and heartbeat logic.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/websocket-connection-manager.md"
-    },
-    {
-      "name": "Xss Prevention Auditor",
-      "slug": "xss-prevention-auditor",
-      "description": "Scans frontend code for dangerous innerHTML or eval usage.",
-      "tier": 1,
-      "role": "sdes",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/sdes/xss-prevention-auditor.md"
+      "path": "claude-native-skills/executives/vpe-reorg-architect.md"
     },
     {
       "name": "A B Test Designer",
@@ -2655,51 +1782,6 @@
       "path": "claude-native-skills/sdms/vendor-evaluation-matrix.md"
     },
     {
-      "name": "Ciso Breach Disclosure Drafter",
-      "slug": "ciso-breach-disclosure-drafter",
-      "description": "Draft SEC-compliant and legally rigorous data breach disclosure memos.",
-      "tier": 1,
-      "role": "executives",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/executives/ciso-breach-disclosure-drafter.md"
-    },
-    {
-      "name": "Cpo Product Vision Narrative",
-      "slug": "cpo-product-vision-narrative",
-      "description": "Draft 3-year product vision narratives aligned with macroeconomic trends and competitor moats.",
-      "tier": 1,
-      "role": "executives",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/executives/cpo-product-vision-narrative.md"
-    },
-    {
-      "name": "Cro Revenue Leakage Analyzer",
-      "slug": "cro-revenue-leakage-analyzer",
-      "description": "Analyze SaaS billing and usage logs to identify and patch enterprise revenue leakage.",
-      "tier": 1,
-      "role": "executives",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/executives/cro-revenue-leakage-analyzer.md"
-    },
-    {
-      "name": "Cto Board Deck Generator",
-      "slug": "cto-board-deck-generator",
-      "description": "Synthesize complex engineering metrics into a high-level Board of Directors slide deck narrative.",
-      "tier": 1,
-      "role": "executives",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/executives/cto-board-deck-generator.md"
-    },
-    {
-      "name": "Vpe Reorg Architect",
-      "slug": "vpe-reorg-architect",
-      "description": "Design Conway's Law compliant organizational restructurings for engineering departments of 500+ headcount.",
-      "tier": 1,
-      "role": "executives",
-      "type": "Markdown Prompt",
-      "path": "claude-native-skills/executives/vpe-reorg-architect.md"
-    },
-    {
       "name": "A B Test Significance Calculator",
       "slug": "a-b-test-significance-calculator",
       "description": "Execute the designated workflow.",
@@ -3652,6 +2734,924 @@
       "role": "tpms",
       "type": "Markdown Prompt",
       "path": "claude-native-skills/tpms/zombie-service-detector.md"
+    },
+    {
+      "name": "Accessibility Aria Fixer",
+      "slug": "accessibility-aria-fixer",
+      "description": "Suggests ARIA labels and HTML fixes for screen readers.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/accessibility-aria-fixer.md"
+    },
+    {
+      "name": "Api Contract Tester",
+      "slug": "api-contract-tester",
+      "description": "Generates Pact or Postman tests based on OpenAPI schemas.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/api-contract-tester.md"
+    },
+    {
+      "name": "Api Payload Mocker",
+      "slug": "api-payload-mocker",
+      "description": "Generates realistic JSON mock data based on schemas.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/api-payload-mocker.md"
+    },
+    {
+      "name": "Async Await Converter",
+      "slug": "async-await-converter",
+      "description": "Converts legacy Promise/Callback chains to async/await.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/async-await-converter.md"
+    },
+    {
+      "name": "Bash Automation Toolkit",
+      "slug": "bash-automation-toolkit",
+      "description": "Writes bash scripts for repetitive local development setup tasks.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/bash-automation-toolkit.md"
+    },
+    {
+      "name": "Bash Script Explainer",
+      "slug": "bash-script-explainer",
+      "description": "Explains dense shell scripts line-by-line.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/bash-script-explainer.md"
+    },
+    {
+      "name": "Big O Calculator",
+      "slug": "big-o-calculator",
+      "description": "Calculates time and space complexity of algorithms.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/big-o-calculator.md"
+    },
+    {
+      "name": "Boundary Value Tester",
+      "slug": "boundary-value-tester",
+      "description": "Generates tests specifically for edge cases and boundaries.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/boundary-value-tester.md"
+    },
+    {
+      "name": "Browser Extension Manifest",
+      "slug": "browser-extension-manifest",
+      "description": "Generates Manifest V3 configurations for Chrome Extensions.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/browser-extension-manifest.md"
+    },
+    {
+      "name": "Caching Strategy Designer",
+      "slug": "caching-strategy-designer",
+      "description": "Designs Redis caching layers for read-heavy API endpoints.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/caching-strategy-designer.md"
+    },
+    {
+      "name": "Changelog Automator",
+      "slug": "changelog-automator",
+      "description": "Formats standard Keep-a-Changelog entries from git commit history.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/changelog-automator.md"
+    },
+    {
+      "name": "Cherry Pick Conflict Resolver",
+      "slug": "cherry-pick-conflict-resolver",
+      "description": "Helps resolve conflicts when backporting hotfixes.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/cherry-pick-conflict-resolver.md"
+    },
+    {
+      "name": "Ci Yaml Fixer",
+      "slug": "ci-yaml-fixer",
+      "description": "Finds syntax and logical errors in GitHub Actions/GitLab CI YAML files.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/ci-yaml-fixer.md"
+    },
+    {
+      "name": "Circuit Breaker Implementer",
+      "slug": "circuit-breaker-implementer",
+      "description": "Writes resilience logic using patterns like Netflix Hystrix.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/circuit-breaker-implementer.md"
+    },
+    {
+      "name": "Code Reviewer Bot",
+      "slug": "code-reviewer-bot",
+      "description": "Performs strict code reviews focusing on SOLID principles.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/code-reviewer-bot.md"
+    },
+    {
+      "name": "Cors Configuration Fixer",
+      "slug": "cors-configuration-fixer",
+      "description": "Generates secure CORS configurations for Express/Spring Boot.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/cors-configuration-fixer.md"
+    },
+    {
+      "name": "Cron Expression Translator",
+      "slug": "cron-expression-translator",
+      "description": "Translates complex cron expressions into plain English.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/cron-expression-translator.md"
+    },
+    {
+      "name": "Cron Job Debugger",
+      "slug": "cron-job-debugger",
+      "description": "Troubleshoots why cron jobs fail to execute in Linux environments.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/cron-job-debugger.md"
+    },
+    {
+      "name": "Css Flexbox Grid Helper",
+      "slug": "css-flexbox-grid-helper",
+      "description": "Generates CSS code for complex UI layouts.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/css-flexbox-grid-helper.md"
+    },
+    {
+      "name": "Css Grid Layout Generator",
+      "slug": "css-grid-layout-generator",
+      "description": "Generates complex CSS Grid layouts from wireframe descriptions.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/css-grid-layout-generator.md"
+    },
+    {
+      "name": "Csv Export Generator",
+      "slug": "csv-export-generator",
+      "description": "Writes optimized backend logic for streaming large database exports to CSV.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/csv-export-generator.md"
+    },
+    {
+      "name": "Cve Patch Analyzer",
+      "slug": "cve-patch-analyzer",
+      "description": "Explains how a specific CVE impacts the codebase and how to patch it.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/cve-patch-analyzer.md"
+    },
+    {
+      "name": "Cyclomatic Complexity Reducer",
+      "slug": "cyclomatic-complexity-reducer",
+      "description": "Simplifies deeply nested loops and conditionals.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/cyclomatic-complexity-reducer.md"
+    },
+    {
+      "name": "Cypress E2E Drafter",
+      "slug": "cypress-e2e-drafter",
+      "description": "Drafts Cypress end-to-end tests for user login flows.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/cypress-e2e-drafter.md"
+    },
+    {
+      "name": "Data Pipeline Dag Writer",
+      "slug": "data-pipeline-dag-writer",
+      "description": "Writes Airflow DAGs for ETL jobs.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/data-pipeline-dag-writer.md"
+    },
+    {
+      "name": "Database Migration Generator",
+      "slug": "database-migration-generator",
+      "description": "Drafts Knex, Alembic, or Prisma schema migration files.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/database-migration-generator.md"
+    },
+    {
+      "name": "Dead Code Hunter",
+      "slug": "dead-code-hunter",
+      "description": "Identifies and safely removes unused functions and variables.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/dead-code-hunter.md"
+    },
+    {
+      "name": "Dependency Vulnerability Updater",
+      "slug": "dependency-vulnerability-updater",
+      "description": "Provides exact commands to resolve npm audit or pip-audit warnings.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/dependency-vulnerability-updater.md"
+    },
+    {
+      "name": "Design Pattern Recommender",
+      "slug": "design-pattern-recommender",
+      "description": "Suggests Gang of Four design patterns based on problem descriptions.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/design-pattern-recommender.md"
+    },
+    {
+      "name": "Docker Root Privilege Remover",
+      "slug": "docker-root-privilege-remover",
+      "description": "Refactors Dockerfiles to run as non-root users.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/docker-root-privilege-remover.md"
+    },
+    {
+      "name": "Dockerfile Linter",
+      "slug": "dockerfile-linter",
+      "description": "Reviews Dockerfiles for security and layer caching best practices.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/dockerfile-linter.md"
+    },
+    {
+      "name": "Dotfiles Configurator",
+      "slug": "dotfiles-configurator",
+      "description": "Suggests optimal .zshrc and .vimrc configurations for developers.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/dotfiles-configurator.md"
+    },
+    {
+      "name": "Dry Code Extractor",
+      "slug": "dry-code-extractor",
+      "description": "Finds duplicated logic and extracts it into reusable utility functions.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/dry-code-extractor.md"
+    },
+    {
+      "name": "Elastic Search Query Builder",
+      "slug": "elastic-search-query-builder",
+      "description": "Builds complex Elasticsearch aggregations and fuzzy matches.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/elastic-search-query-builder.md"
+    },
+    {
+      "name": "Feature Flag Wrapper",
+      "slug": "feature-flag-wrapper",
+      "description": "Wraps existing logic safely in LaunchDarkly feature toggles.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/feature-flag-wrapper.md"
+    },
+    {
+      "name": "File Upload Streamer",
+      "slug": "file-upload-streamer",
+      "description": "Writes memory-efficient file upload streaming logic.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/file-upload-streamer.md"
+    },
+    {
+      "name": "Floating Point Currency Fixer",
+      "slug": "floating-point-currency-fixer",
+      "description": "Refactors float math into precise decimal/integer currency math.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/floating-point-currency-fixer.md"
+    },
+    {
+      "name": "Frontend Bundle Optimizer",
+      "slug": "frontend-bundle-optimizer",
+      "description": "Suggests Webpack/Vite config changes to reduce JS bundle size.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/frontend-bundle-optimizer.md"
+    },
+    {
+      "name": "Frontend Ux Architect",
+      "slug": "frontend-ux-architect",
+      "description": "Generate highly polished, production-grade React/Vue components using modern design systems (Tailwind, Radix, Framer Motion). Strictly avoid 'ugly' or generic boilerplate.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/frontend-ux-architect.md"
+    },
+    {
+      "name": "Garbage Collection Tuner",
+      "slug": "garbage-collection-tuner",
+      "description": "Suggests JVM or V8 flag adjustments for GC pauses.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/garbage-collection-tuner.md"
+    },
+    {
+      "name": "Git Bisect Helper",
+      "slug": "git-bisect-helper",
+      "description": "Explains how to use git bisect to find the commit that introduced a bug.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/git-bisect-helper.md"
+    },
+    {
+      "name": "Git Conflict Resolver",
+      "slug": "git-conflict-resolver",
+      "description": "Provides step-by-step instructions for resolving complex merge conflicts.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/git-conflict-resolver.md"
+    },
+    {
+      "name": "Git Rebase Interactive Guide",
+      "slug": "git-rebase-interactive-guide",
+      "description": "Provides exact steps for squashing and rebasing messy branches.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/git-rebase-interactive-guide.md"
+    },
+    {
+      "name": "Github Actions Yaml Generator",
+      "slug": "github-actions-yaml-generator",
+      "description": "Writes CI/CD pipelines for linting, testing, and Docker builds.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/github-actions-yaml-generator.md"
+    },
+    {
+      "name": "Graphql Query Builder",
+      "slug": "graphql-query-builder",
+      "description": "Helps construct efficient GraphQL queries and mutations.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/graphql-query-builder.md"
+    },
+    {
+      "name": "Graphql Resolver Optimizer",
+      "slug": "graphql-resolver-optimizer",
+      "description": "Optimizes GraphQL resolvers using DataLoader to prevent N+1.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/graphql-resolver-optimizer.md"
+    },
+    {
+      "name": "Grpc Protobuf Designer",
+      "slug": "grpc-protobuf-designer",
+      "description": "Designs backward-compatible Protocol Buffer schemas.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/grpc-protobuf-designer.md"
+    },
+    {
+      "name": "Html Semantic Auditor",
+      "slug": "html-semantic-auditor",
+      "description": "Refactors div-soup into semantic HTML5 tags.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/html-semantic-auditor.md"
+    },
+    {
+      "name": "Image Optimization Script",
+      "slug": "image-optimization-script",
+      "description": "Writes bash scripts to bulk-compress images for web delivery.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/image-optimization-script.md"
+    },
+    {
+      "name": "Internationalization I18N Setup",
+      "slug": "internationalization-i18n-setup",
+      "description": "Extracts hardcoded strings into translation resource files.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/internationalization-i18n-setup.md"
+    },
+    {
+      "name": "Jest Setup Helper",
+      "slug": "jest-setup-helper",
+      "description": "Writes boilerplate configuration for complex Jest test suites.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/jest-setup-helper.md"
+    },
+    {
+      "name": "Jwt Decoder Helper",
+      "slug": "jwt-decoder-helper",
+      "description": "Explains the contents and signature mechanism of provided JWTs.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/jwt-decoder-helper.md"
+    },
+    {
+      "name": "Jwt Implementation Reviewer",
+      "slug": "jwt-implementation-reviewer",
+      "description": "Checks JWT configurations for weak signing algorithms.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/jwt-implementation-reviewer.md"
+    },
+    {
+      "name": "Kafka Topic Partitioner",
+      "slug": "kafka-topic-partitioner",
+      "description": "Suggests partition keys for evenly distributing Kafka streams.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/kafka-topic-partitioner.md"
+    },
+    {
+      "name": "Kubernetes Yaml Generator",
+      "slug": "kubernetes-yaml-generator",
+      "description": "Generates Deployment, Service, and Ingress manifests.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/kubernetes-yaml-generator.md"
+    },
+    {
+      "name": "Load Test Script Writer",
+      "slug": "load-test-script-writer",
+      "description": "Writes k6 or JMeter scripts to simulate high concurrency.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/load-test-script-writer.md"
+    },
+    {
+      "name": "Local Storage Manager",
+      "slug": "local-storage-manager",
+      "description": "Writes safe wrappers for localStorage with JSON parsing and TTLs.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/local-storage-manager.md"
+    },
+    {
+      "name": "Log Formatting Standardizer",
+      "slug": "log-formatting-standardizer",
+      "description": "Refactors print statements into structured JSON logging.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/log-formatting-standardizer.md"
+    },
+    {
+      "name": "Magic Number Eliminator",
+      "slug": "magic-number-eliminator",
+      "description": "Replaces hardcoded values with named constants or enums.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/magic-number-eliminator.md"
+    },
+    {
+      "name": "Makefile Generator",
+      "slug": "makefile-generator",
+      "description": "Writes Makefiles to standardize local build and test commands.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/makefile-generator.md"
+    },
+    {
+      "name": "Memory Leak Hunter",
+      "slug": "memory-leak-hunter",
+      "description": "Suggests profiling strategies for identifying memory leaks in Node/Python.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/memory-leak-hunter.md"
+    },
+    {
+      "name": "Memory Profiling Guide",
+      "slug": "memory-profiling-guide",
+      "description": "Suggests steps to find memory leaks using Chrome DevTools or Py-Spy.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/memory-profiling-guide.md"
+    },
+    {
+      "name": "Mock Data Generator",
+      "slug": "mock-data-generator",
+      "description": "Generates realistic JSON fixtures for unit tests.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/mock-data-generator.md"
+    },
+    {
+      "name": "Mutation Testing Explainer",
+      "slug": "mutation-testing-explainer",
+      "description": "Explains how to implement mutation testing to catch weak tests.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/mutation-testing-explainer.md"
+    },
+    {
+      "name": "N Plus One Query Fixer",
+      "slug": "n-plus-one-query-fixer",
+      "description": "Identifies and resolves N+1 query problems in ORMs (Django/Prisma).",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/n-plus-one-query-fixer.md"
+    },
+    {
+      "name": "Naming Convention Enforcer",
+      "slug": "naming-convention-enforcer",
+      "description": "Renames variables for extreme clarity and domain accuracy.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/naming-convention-enforcer.md"
+    },
+    {
+      "name": "Nginx Reverse Proxy Config",
+      "slug": "nginx-reverse-proxy-config",
+      "description": "Generates optimized NGINX configs with SSL and gzip.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/nginx-reverse-proxy-config.md"
+    },
+    {
+      "name": "Nosql Schema Designer",
+      "slug": "nosql-schema-designer",
+      "description": "Designs DynamoDB or MongoDB schemas optimized for specific access patterns.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/nosql-schema-designer.md"
+    },
+    {
+      "name": "Oauth2 Flow Explainer",
+      "slug": "oauth2-flow-explainer",
+      "description": "Provides sequence diagrams and code snippets for OAuth 2.0 PKCE.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/oauth2-flow-explainer.md"
+    },
+    {
+      "name": "Pdf Generation Helper",
+      "slug": "pdf-generation-helper",
+      "description": "Provides code to generate PDFs from HTML using Puppeteer or pdfkit.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/pdf-generation-helper.md"
+    },
+    {
+      "name": "Pii Anonymization Script",
+      "slug": "pii-anonymization-script",
+      "description": "Writes SQL/Python scripts to scramble PII in staging databases.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/pii-anonymization-script.md"
+    },
+    {
+      "name": "Playwright Test Generator",
+      "slug": "playwright-test-generator",
+      "description": "Generate bulletproof, resilient Playwright E2E tests from screenshots or DOM snippets, prioritizing data-test-id over brittle CSS selectors.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/playwright-test-generator.md"
+    },
+    {
+      "name": "Prometheus Alert Rules",
+      "slug": "prometheus-alert-rules",
+      "description": "Writes PromQL queries for CPU and HTTP 5xx alerting.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/prometheus-alert-rules.md"
+    },
+    {
+      "name": "Query Plan Analyzer",
+      "slug": "query-plan-analyzer",
+      "description": "Explains PostgreSQL EXPLAIN ANALYZE outputs.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/query-plan-analyzer.md"
+    },
+    {
+      "name": "Rate Limiting Middleware",
+      "slug": "rate-limiting-middleware",
+      "description": "Writes Redis-based rate limiting middleware for APIs.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/rate-limiting-middleware.md"
+    },
+    {
+      "name": "React Render Optimizer",
+      "slug": "react-render-optimizer",
+      "description": "Identifies unnecessary re-renders in React components.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/react-render-optimizer.md"
+    },
+    {
+      "name": "Readme Documentation Generator",
+      "slug": "readme-documentation-generator",
+      "description": "Drafts beautiful GitHub READMEs from source code analysis.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/readme-documentation-generator.md"
+    },
+    {
+      "name": "Regex Explainer",
+      "slug": "regex-explainer",
+      "description": "Breaks down and explains complex regular expressions.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/regex-explainer.md"
+    },
+    {
+      "name": "Regex Performance Tuner",
+      "slug": "regex-performance-tuner",
+      "description": "Fixes catastrophic backtracking vulnerabilities in RegEx.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/regex-performance-tuner.md"
+    },
+    {
+      "name": "Rest Api Versioning Strategy",
+      "slug": "rest-api-versioning-strategy",
+      "description": "Implements URL or Header-based API versioning in code.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/rest-api-versioning-strategy.md"
+    },
+    {
+      "name": "Retry With Backoff Writer",
+      "slug": "retry-with-backoff-writer",
+      "description": "Implements exponential backoff and jitter for API calls.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/retry-with-backoff-writer.md"
+    },
+    {
+      "name": "Service Worker Caching",
+      "slug": "service-worker-caching",
+      "description": "Implements Workbox service workers for offline PWA support.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/service-worker-caching.md"
+    },
+    {
+      "name": "Solid Principle Refactor",
+      "slug": "solid-principle-refactor",
+      "description": "Refactors classes to adhere strictly to SOLID principles.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/solid-principle-refactor.md"
+    },
+    {
+      "name": "Sql Index Recommender",
+      "slug": "sql-index-recommender",
+      "description": "Analyzes slow queries and recommends precise compound indexes.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/sql-index-recommender.md"
+    },
+    {
+      "name": "Sql Injection Patcher",
+      "slug": "sql-injection-patcher",
+      "description": "Refactors string-interpolated SQL to use parameterized queries.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/sql-injection-patcher.md"
+    },
+    {
+      "name": "Sql Query Optimizer",
+      "slug": "sql-query-optimizer",
+      "description": "Analyzes SQL queries and suggests indexing/optimization strategies.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/sql-query-optimizer.md"
+    },
+    {
+      "name": "Stack Trace Decrypter",
+      "slug": "stack-trace-decrypter",
+      "description": "Explains cryptic Java or Node.js stack traces in plain English.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/stack-trace-decrypter.md"
+    },
+    {
+      "name": "Svg Animation Helper",
+      "slug": "svg-animation-helper",
+      "description": "Generates CSS keyframes for animating SVG paths.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/svg-animation-helper.md"
+    },
+    {
+      "name": "Swagger Openapi Generator",
+      "slug": "swagger-openapi-generator",
+      "description": "Generates OpenAPI 3.0 YAML specs from code annotations.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/swagger-openapi-generator.md"
+    },
+    {
+      "name": "Tailwind Class Translator",
+      "slug": "tailwind-class-translator",
+      "description": "Translates raw CSS into Tailwind utility classes.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/tailwind-class-translator.md"
+    },
+    {
+      "name": "Tech Spec Drafter",
+      "slug": "tech-spec-drafter",
+      "description": "Drafts technical implementation plans from a simple feature description.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/tech-spec-drafter.md"
+    },
+    {
+      "name": "Terminal Cli Builder",
+      "slug": "terminal-cli-builder",
+      "description": "Generates scaffolding for command-line tools using Commander/Click.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/terminal-cli-builder.md"
+    },
+    {
+      "name": "Terraform Module Drafter",
+      "slug": "terraform-module-drafter",
+      "description": "Drafts Terraform HCL for provisioning AWS S3 and CloudFront.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/terraform-module-drafter.md"
+    },
+    {
+      "name": "Test Driven Stubber",
+      "slug": "test-driven-stubber",
+      "description": "Generates empty function stubs and failing tests for TDD.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/test-driven-stubber.md"
+    },
+    {
+      "name": "Time Zone Bug Fixer",
+      "slug": "time-zone-bug-fixer",
+      "description": "Fixes bugs related to UTC conversions and Daylight Saving Time.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/time-zone-bug-fixer.md"
+    },
+    {
+      "name": "Type Hint Generator",
+      "slug": "type-hint-generator",
+      "description": "Adds strict Python/TypeScript type hints to untyped codebases.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/type-hint-generator.md"
+    },
+    {
+      "name": "Unit Test Generator",
+      "slug": "unit-test-generator",
+      "description": "Generates comprehensive unit tests for given functions.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/unit-test-generator.md"
+    },
+    {
+      "name": "Variable Name Generator",
+      "slug": "variable-name-generator",
+      "description": "Suggests clean, descriptive variable and function names.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/variable-name-generator.md"
+    },
+    {
+      "name": "Web Scraping Resilience",
+      "slug": "web-scraping-resilience",
+      "description": "Writes robust BeautifulSoup/Puppeteer scripts with proxy rotation.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/web-scraping-resilience.md"
+    },
+    {
+      "name": "Web Vitals Optimizer",
+      "slug": "web-vitals-optimizer",
+      "description": "Suggests code changes to improve LCP, CLS, and INP metrics.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/web-vitals-optimizer.md"
+    },
+    {
+      "name": "Websocket Connection Manager",
+      "slug": "websocket-connection-manager",
+      "description": "Writes robust WebSocket reconnection and heartbeat logic.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/websocket-connection-manager.md"
+    },
+    {
+      "name": "Xss Prevention Auditor",
+      "slug": "xss-prevention-auditor",
+      "description": "Scans frontend code for dangerous innerHTML or eval usage.",
+      "tier": 1,
+      "role": "sdes",
+      "type": "Markdown Prompt",
+      "path": "claude-native-skills/sdes/xss-prevention-auditor.md"
     },
     {
       "name": "A B Test Significance Calculator",
