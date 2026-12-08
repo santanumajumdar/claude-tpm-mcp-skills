@@ -1,12 +1,20 @@
 # 🔌 Tier 2: Model Context Protocol (MCP) Servers
 
-Welcome to the heart of Tier 2. This directory contains **100+ local FastMCP servers**.
+Welcome to Tier 2. This directory contains **120 local FastMCP servers** powered by `tpm_mcp_core` (exposing `@mcp.tool()`, `@mcp.resource()`, and `@mcp.prompt()` primitives).
 
-While Tier 1 skills are pure text prompts, Tier 2 MCP servers actually **execute code locally**. They allow Claude to autonomously fetch data from your databases, trigger GitHub Actions, query Jira, and read AWS CloudWatch logs.
+While Tier 1 skills are pure text prompts, Tier 2 MCP servers **execute locally** over `stdio`—performing quantitative analysis, security scanning, FinOps optimization, Monte Carlo forecasting, and live API orchestration (AWS, GitHub, Linear, Jira, Datadog, PagerDuty, PostgreSQL).
 
-## 🚀 How to Use
-1. Navigate into any specific server's folder (e.g., `/postgres-database-server`).
-2. Read its internal `README.md` for specific `requirements.txt` dependencies.
-3. Add the server to your `claude_desktop_config.json`.
+## 🚀 Quick Start (CLI Wizard & `.mcp.json`)
 
-*To enable Agent-First Discovery so Claude can search this folder itself, use the [skill-discovery-server](./skill-discovery-server).*
+```bash
+# Inspect environment & registry health
+python3 scripts/mcp_cli.py doctor
+
+# Search for AI / TPM skills
+python3 scripts/mcp_cli.py search eval
+
+# Generate ready-to-paste .mcp.json / claude_desktop_config.json config
+python3 scripts/mcp_cli.py config ai-agent-eval-tracker llm-token-budget-governor launch-readiness-gatekeeper
+```
+
+*To enable Agent-First Discovery across all 534+ skills across all 5 tiers, attach [skill-discovery-server](./skill-discovery-server).*

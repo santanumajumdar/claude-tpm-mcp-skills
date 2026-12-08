@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>🧠 Big Tech AI Skills Megarepo (Claude, Cursor, Windsurf & MCP)</h1>
-  <p><b>The ultimate library of 400+ AI Skills for TPMs, PMs, SDMs, and SDEs in Big Tech.</b></p>
+  <h1>🧠 Big Tech AI &amp; TPM MCP Skills Megarepo (Claude, Cursor, Windsurf &amp; MCP)</h1>
+  <p><b>The ultimate open-source library of 534+ AI Skills, 120 FastMCP Servers, CLI Harnesses, and Multi-Agent Swarms for Technical Program Managers &amp; Engineering Leaders.</b></p>
   
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
@@ -8,41 +8,69 @@
 
 ## 📌 Overview
 
-<br/>
+This repository provides production-grade AI personas, Model Context Protocol (MCP) servers, `SKILL.md` harnesses, and multi-agent orchestrators tailored for Big Tech Engineering Leaders.
 
-This repository provides highly advanced AI personas and skills tailored for Engineering Leaders. We offer two distinct tiers of usage depending on your technical comfort level.
-
-### 🌟 Tier 1: Claude Native Skills (No-Code)
-Located in the `/claude-native-skills/` directory. These are purely prompt-based skills. 
-**How to use:** Simply download the `.md` file and upload it directly into your Claude Web UI / Enterprise using the **"Upload skill"** button.
-- 📁 **`/tpms`**: 100 Skills for Technical Program Managers
+### 🌟 Tier 1: Claude Native Skills (No-Code — 405 Skills)
+Located in `/claude-native-skills/`. Prompt-based skills ready for direct upload into Claude Web / Enterprise:
+- 📁 **`/tpms`**: 106 Skills for Technical Program Managers (including 2026 AI Launch ORR, LLM Evals, EU AI Act, MCP Governance, AI FinOps, and DevEx)
 - 📁 **`/pms`**: 100 Skills for Product Managers
 - 📁 **`/sdms`**: 100 Skills for Software Development Managers
 - 📁 **`/sdes`**: 100 Skills for Software Engineers
-- 📁 **`/executives`**: 5 Highly Strategic Skills for C-Suite (CTO, CISO, VPE, CPO)
+- 📁 **`/executives`**: 5 Strategic Skills for C-Suite (CTO, CISO, VPE, CPO, CRO)
 
 
-### 🔌 Tier 2: MCP Servers (Advanced / Local Execution)
-Located in the `/skills/` directory. These are the 106 TPM skills implemented as **Model Context Protocol (MCP)** servers. 
-**How to use:** These require local Python execution. They connect directly to your local APIs (Jira, GitHub, Datadog, AWS) so Claude can autonomously fetch data and execute workflows.
+### 🔌 Tier 2: FastMCP Servers (119 Domain Servers + Tier 4 Router = 120 MCP Servers)
+Located in `/skills/` and backed by `tpm_mcp_core/`. Each server exposes `@mcp.tool()`, `@mcp.resource()`, and `@mcp.prompt()` primitives with deterministic analytical engines + live API hooks (AWS, GitHub, Linear, Jira, Datadog, PagerDuty, PostgreSQL).
 
 
-### ⚙️ Tier 3: Claude Code Terminal Harnesses (Advanced CLI)
-Located in `/claude-code-terminal-harnesses`. These are multi-phase, stateful agent frameworks designed specifically for developers using Anthropic's **Claude Code**, **Cursor**, **Windsurf**, and **Aider**. 
-- Features custom terminal **Slash Commands** (e.g., `/tdd`, `/triage`).
-- Maintains **Persistent Project Memory** across terminal sessions.
-- Includes a 1-click installer (`install_harnesses.sh`) to inject them into `~/.claude/skills`.
+### ⚙️ Tier 3: Claude Code &amp; Agent Terminal Harnesses (7 Harnesses)
+Located in `/claude-code-terminal-harnesses/`. Supports `SKILL.md` open-format directories via `./claude-code-terminal-harnesses/install_harnesses.sh` for **Claude Code**, **Cursor**, **Windsurf**, and **Universal Agents (`~/.agents/skills`)**, including `/triage`, `/orr-check`, `/eval-diff`, `/mcp-new`, and `/tdd`.
 
 
 ### 🤖 Tier 4: Agent-First Skill Discovery (MCP Meta-Server)
-Inspired by AAS Core, located in `/skills/skill-discovery-server`. 
-Instead of manually searching for skills, run this MCP server. Claude will gain a `search_catalog` tool, allowing it to **autonomously query the 400+ skill JSON bundle** and hot-load new capabilities into its own context dynamically based on the current codebase problem.
+Located in `/skills/skill-discovery-server/`. Indexes all 534+ skills across all 5 tiers, recommends end-to-end TPM workflows (`recommend_tpm_workflow`), and generates `.mcp.json` configurations (`get_mcp_config`).
 
 
-### 🐝 Tier 5: Autonomous Multi-Agent Swarms (NEW)
-Located in `/swarms`. Why use one agent when you can use five? These Python orchestrators chain our personas together. For example, the `saas_factory_swarm.py` spins up a CPO to write the vision, passes it to a TPM for Jira breakdown, and hands it to an SDE swarm to write the code concurrently.
+### 🐝 Tier 5: Autonomous Multi-Agent Swarms (2 Orchestrators)
+Located in `/swarms/`. Chains Tier 2 MCP tools end-to-end via `saas_factory_swarm.py` (Vision -> Backlog -> C4 -> ORR) and `incident_command_swarm.py` (Triage -> RCA -> Blameless COE).
+
+
+## ⚡ Quick Start (CLI Wizard, `.mcp.json` &amp; Docker)
+
+```bash
+pip install -r requirements.txt
+
+# Check health and inspect tools/resources/prompts
+python3 scripts/mcp_cli.py doctor
+python3 scripts/mcp_cli.py inspect ai-agent-eval-tracker
+
+# Generate .mcp.json / claude_desktop_config.json for selected skills
+python3 scripts/mcp_cli.py config ai-agent-eval-tracker llm-token-budget-governor launch-readiness-gatekeeper
+
+# Or run containerized via Docker Compose
+docker compose run --rm -i skill-discovery
+```
 
 ---
+
+## 🆕 Latest 2026 AI &amp; Program Management MCP Servers
+
+| Skill | Description | Key Capabilities |
+|-------|-------------|------------------|
+| [AI Agent Eval Tracker](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/ai-agent-eval-tracker) | Regression &amp; `pass@k` release gating for LLM agents. | `evaluate_eval_suite`, `compute_pass_at_k` |
+| [LLM Token Budget Governor](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/llm-token-budget-governor) | AI FinOps burn tracking &amp; prompt-cache hit audits. | `audit_token_spend`, `recommend_model_routing` |
+| [MCP Server Health Monitor](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/mcp-server-health-monitor) | Audits MCP schemas, docstrings &amp; tool-poisoning risks. | `audit_mcp_server_file`, `scan_mcp_config_security` |
+| [Prompt Guardrail Red-Teamer](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/prompt-guardrail-redteamer) | OWASP LLM Top-10 prompt-injection &amp; PII scanner. | `evaluate_prompt_safety` |
+| [AI Compliance EU AI Act Auditor](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/ai-compliance-eu-ai-act-auditor) | EU AI Act risk tiering, NIST RMF &amp; Model Card audit. | `classify_ai_system_risk`, `audit_model_card` |
+| [Launch Readiness Gatekeeper](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/launch-readiness-gatekeeper) | Tier-0/Tier-1 Operational Readiness Review (ORR) gate. | `evaluate_orr_readiness` |
+| [Program RAID Log Manager](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/program-raid-log-manager) | Impact x likelihood RAID scoring &amp; escalations. | `evaluate_raid_log`, `generate_raid_markdown_table` |
+| [RFC Design Review Facilitator](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/rfc-design-review-facilitator) | 100-point RFC NFR rubric &amp; partner sign-off tracker. | `score_rfc_completeness`, `track_rfc_signoffs` |
+| [DORA Flow Metrics Analyzer](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/dora-flow-metrics-analyzer) | DORA 4-Keys, P50/P90 cycle time &amp; flow efficiency. | `analyze_dora_and_flow` |
+| [Cross-Org Dependency Resolver](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/cross-org-dependency-resolver) | Critical Path Method (CPM), slack &amp; Mermaid graphs. | `analyze_program_critical_path` |
+| [Linear GitHub Sync Orchestrator](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/linear-github-sync-orchestrator) | Detects Linear cycle vs GitHub PR status drift. | `reconcile_linear_and_github` |
+| [API Breaking Change Detector](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/api-breaking-change-detector) | OpenAPI 3.x YAML/JSON breaking-change PR gate. | `diff_openapi_specs` |
+| [Capacity Monte Carlo Forecaster](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/capacity-monte-carlo-forecaster) | 5,000-trial Monte Carlo P50/P80/P95 ship dates. | `forecast_delivery_sprints` |
+| [Executive QBR Deck Generator](https://github.com/santanumajumdar/claude-tpm-mcp-skills/tree/main/skills/executive-qbr-deck-generator) | Quarterly OKR attainment &amp; QBR slide synthesis. | `synthesize_qbr_brief` |
 
 ---
 
